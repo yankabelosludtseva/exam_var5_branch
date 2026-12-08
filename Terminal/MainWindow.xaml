@@ -23,5 +23,8 @@
                 </GridView>
             </ListView.View>
         </ListView>
+
+        <Button Content="Получить" x:Name="button" Grid.Row="1"
+                Click="Get" HorizontalAlignment="Left" Width="128" Height="33"/>
     </Grid>
 </Window>
